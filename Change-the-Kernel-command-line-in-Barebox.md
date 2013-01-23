@@ -18,3 +18,5 @@ Every barebox variables beginning with `linux.botargs.` will be concatenated by 
 When you're done, you can save and quit the editor by doing CTRL+D.
 
 Finally, to make your changes persistent and actually store these changes to the SD card, do `saveenv`. Otherwise, the new values will be used at the next kernel boot, but will be lost after that.
+
+You can then boot the kernel with your changes by doing the command `boot`.
