@@ -15,5 +15,17 @@ In order to work properly, the CFA-10036 and its expansion boards expects to hav
         <tr>
           <td>CFA-10049</td><td>0x2</td>
         </tr>
+        <tr>
+          <td>CFA-10055</td><td>0x3</td>
+        </tr>
+        <tr>
+          <td>CFA-10056</td><td>0x4</td>
+        </tr>
+        <tr>
+          <td>CFA-10057</td><td>0x5</td>
+        </tr>
+        <tr>
+          <td>CFA-10058</td><td>0x6</td>
+        </tr>
       </table>
     * [AT24 flashing procedure](Write-to-the-AT24-in-Barebox)
