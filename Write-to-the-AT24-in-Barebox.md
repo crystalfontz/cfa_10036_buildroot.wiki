@@ -9,26 +9,32 @@ The detail of the board IDs can be found on the [flashing procedure page](Factor
 
   * The second ROM to flash if needed is the AT24 EEPROM found on the CFA-10037, CFA-10049, CFA-10057 (CFA-920), and CFA-10058 (CFA-921). For now, only the first byte of this EEPROM is used to store the variant ID of the expansion board it is found on. These values must be set according to the following table:
 
-    * <table>
-        <tr>
-          <th>Board Name</th><th>Board ID</th>
-        </tr>
-        <tr>
-          <td>CFA-10037</td><td>0x1</td>
-        </tr>
-        <tr>
-          <td>CFA-10049</td><td>0x2</td>
-        </tr>
-        <tr>
-          <td>CFA-10055</td><td>0x3</td>
-        </tr>
-        <tr>
-          <td>CFA-10056</td><td>0x4</td>
-        </tr>
-        <tr>
-          <td>CFA-10057</td><td>0x5</td>
-        </tr>
-        <tr>
-          <td>CFA-10058</td><td>0x6</td>
-        </tr>
-      </table>
+<table>
+	<tr>
+		<th>Board Name</th><th>Board ID</th>
+	</tr>
+	<tr>
+		<td>CFA-10037</td><td>0x1</td>
+	</tr>
+	<tr>
+		<td>CFA-10049</td><td>0x2</td>
+	</tr>
+	<tr>
+		<td>CFA-10055</td><td>0x3</td>
+	</tr>
+	<tr>
+		<td>CFA-10056</td><td>0x4</td>
+	</tr>
+	<tr>
+		<td>CFA-10057</td><td>0x5</td>
+	</tr>
+	<tr>
+		<td>CFA-10058</td><td>0x6</td>
+	</tr>
+	<tr>
+		<td>CFA-10065-1</td><td>0x7</td>
+	</tr>
+	<tr>
+		<td>CFA-10065-2</td><td>0x8</td>
+	</tr>
+</table>
