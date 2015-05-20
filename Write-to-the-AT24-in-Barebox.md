@@ -37,4 +37,7 @@ The detail of the board IDs can be found on the [flashing procedure page](Factor
 	<tr>
 		<td>CFA-10065-2</td><td>0x8</td>
 	</tr>
+	<tr>
+		<td>CFA-10071</td><td>0x9</td>
+	</tr>
 </table>
